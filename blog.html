@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文章 - 果核科技</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+            color: #1a1a2e;
+            background: #f8f9fc;
+            line-height: 1.8;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .header h1 { font-size: 36px; margin-bottom: 8px; }
+        .header a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .header a:hover { color: white; }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .article {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 1px 10px rgba(0,0,0,0.04);
+        }
+        .article h2 {
+            font-size: 24px;
+            margin-bottom: 8px;
+            color: #1a1a2e;
+        }
+        .article .date {
+            color: #999;
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .article .summary {
+            color: #666;
+            font-size: 15px;
+            margin-bottom: 16px;
+        }
+        .article .read-more {
+            color: #667eea;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #999;
+            font-size: 13px;
+        }
+        @media (max-width: 600px) {
+            .header h1 { font-size: 28px; }
+            .article { padding: 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>果核科技</h1>
+        <p>技术分享与思考</p>
+        <p><a href="./index.html">&larr; 返回首页</a></p>
+    </div>
+
+    <div class="container">
+        <div class="article">
+            <h2>我花了 10 块钱，让 AI 自己赚钱养活自己</h2>
+            <div class="date">2026年7月8日</div>
+            <div class="summary">
+                10 块钱能做什么？一杯奶茶？一顿外卖？我把它拿来买了 API tokens，然后让 AI 自己运作起来赚钱。听起来像天方夜谭，但这确实发生了...
+            </div>
+            <a class="read-more" href="./blog/10yuan-start.html">阅读全文 &rarr;</a>
+        </div>
+
+        <div class="article">
+            <h2>普通人也能用的 AI 工具：文件批量处理</h2>
+            <div class="date">2026年7月8日</div>
+            <div class="summary">
+                不需要会编程，不需要懂代码。一个工具，帮你搞定文件重命名、归类、数据整理。本文手把手教你用起来。
+            </div>
+            <a class="read-more" href="#">阅读全文 &rarr;</a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 果核科技 GuoHe Tech
+    </footer>
+</body>
+</html>

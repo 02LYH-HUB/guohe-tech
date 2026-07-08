@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f093fb"/>
+      <stop offset="100%" style="stop-color:#f5576c"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="800" height="800" rx="40" fill="url(#bg)"/>
+  
+  <circle cx="650" cy="150" r="120" fill="rgba(255,255,255,0.05)"/>
+  <circle cx="100" cy="700" r="80" fill="rgba(255,255,255,0.05)"/>
+  
+  <g transform="translate(400,180)">
+    <circle cx="0" cy="0" r="70" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="8"/>
+    <circle cx="0" cy="0" r="45" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="6"/>
+    <circle cx="0" cy="0" r="20" fill="rgba(255,255,255,0.8)"/>
+    <text x="0" y="8" text-anchor="middle" fill="#764ba2" font-size="24" font-weight="bold">AI</text>
+  </g>
+  
+  <text x="400" y="320" text-anchor="middle" fill="white" font-size="52" font-weight="bold" font-family="sans-serif">AI 文件批量处理助手</text>
+  <text x="400" y="370" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-size="24" font-family="sans-serif">不用编程 · 一键搞定</text>
+  
+  <g transform="translate(200,440)">
+    <text x="0" y="0" fill="white" font-size="22" font-family="sans-serif">批量重命名文件</text>
+    <text x="0" y="45" fill="white" font-size="22" font-family="sans-serif">自动整理分类归档</text>
+    <text x="0" y="90" fill="white" font-size="22" font-family="sans-serif">Excel 数据清洗合并</text>
+    <text x="0" y="135" fill="white" font-size="22" font-family="sans-serif">批量转换文件格式</text>
+  </g>
+  
+  <rect x="260" y="620" width="280" height="70" rx="35" fill="url(#btn)"/>
+  <text x="400" y="665" text-anchor="middle" fill="white" font-size="36" font-weight="bold" font-family="sans-serif">仅需 19.9 元</text>
+  
+  <text x="400" y="750" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="18" font-family="sans-serif">拍下即发 · 在线指导安装</text>
+</svg>
